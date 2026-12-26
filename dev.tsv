@@ -1,0 +1,40 @@
+id	category	text	spoken	focus
+nn_form_01	form	Eg veit ikkje kva ho meiner om det.	eg veit ikkje kva ho meiner om det	eg veit ikkje kva ho
+nn_form_03	form	Kvifor har dei ikkje svara på brevet enno?	kvifor har dei ikkje svara på brevet enno	kvifor dei ikkje svara enno
+nn_form_05	form	Ho har budd heime heile livet sitt.	ho har budd heime heile livet sitt	ho budd heime heile
+nn_form_07	form	Han sa at han sjølv skulle ta seg av det.	han sa at han sjølv skulle ta seg av det	sjølv
+nn_form_09	form	Nokon må ha teke med seg nøkkelen.	nokon må ha teke med seg nøkkelen	nokon teke
+nn_form_11	form	No har vi ikkje meir tid att.	no har vi ikkje meir tid att	no ikkje meir att
+nn_form_13	form	Er det mogleg å få svar før helga?	er det mogleg å få svar før helga	mogleg helga
+nn_form_15	form	Dei fleste kjem tilbake om sommaren.	dei fleste kjem tilbake om sommaren	dei kjem sommaren
+nn_form_17	form	Kjærleiken hennar var stor og varm.	kjærleiken hennar var stor og varm	kjærleiken hennar
+nn_form_19	form	Ingen visste kvar dei hadde vore.	ingen visste kvar dei hadde vore	visste kvar dei vore
+nn_infl_01	inflection	Gutane og jentene leikte ute i snøen.	gutane og jentene leikte ute i snøen	gutane jentene leikte
+nn_infl_03	inflection	Husa langs fjorden er gamle og kvite.	husa langs fjorden er gamle og kvite	husa kvite
+nn_infl_05	inflection	Ho las boka og skreiv eit lite dikt.	ho las boka og skreiv eit lite dikt	las skreiv eit
+nn_infl_07	inflection	Hesten åt høy og drakk vatn frå bekken.	hesten åt høy og drakk vatn frå bekken	åt vatn frå
+nn_infl_09	inflection	Spørsmåla var vanskelegare enn svara.	spørsmåla var vanskelegare enn svara	spørsmåla vanskelegare svara
+nn_infl_11	inflection	Opplæringa skal vere lik for alle elevane.	opplæringa skal vere lik for alle elevane	opplæringa vere elevane
+nn_infl_13	inflection	Dei vaksne sat inne medan borna leikte.	dei vaksne sat inne medan borna leikte	vaksne medan borna
+nn_infl_15	inflection	Ho ville gjerne vite meir om tilboda.	ho ville gjerne vite meir om tilboda	vite meir tilboda
+nn_num_01	numbers	Møtet startar klokka 14.30 i rom 21.	møtet startar klokka fjorten tretti i rom tjueein || møtet startar klokka fjorten tretti i rom ein og tjue || møtet startar klokka halv tre i rom tjueein	startar klokka
+nn_num_03	numbers	Grunnlova vart skriven i 1814.	grunnlova vart skriven i attenhundre og fjorten || grunnlova vart skriven i atten fjorten	grunnlova skriven
+nn_num_05	numbers	Om lag 25 prosent av teksten skal vere på nynorsk.	om lag tjuefem prosent av teksten skal vere på nynorsk || om lag fem og tjue prosent av teksten skal vere på nynorsk	prosent vere nynorsk
+nn_num_07	numbers	Bussen går kvart 15. minutt.	bussen går kvart femtande minutt	kvart femtande minutt
+nn_num_09	numbers	Boka har 312 sider.	boka har tre hundre og tolv sider	tre hundre og tolv
+nn_num_11	numbers	Temperaturen fall til −12 grader i natt.	temperaturen fall til minus tolv grader i natt	minus tolv
+nn_abbr_01	abbreviations	Ta med matpakke, t.d. brødskiver eller frukt.	ta med matpakke til dømes brødskiver eller frukt	til dømes
+nn_abbr_03	abbreviations	Du treng papir, blyant, viskelêr osb.	du treng papir blyant viskelêr og så bortetter	og så bortetter
+nn_abbr_05	abbreviations	Sjå nr. 4 i lista, jf. vedlegget.	sjå nummer fire i lista jamfør vedlegget	nummer fire jamfør
+nn_abbr_07	abbreviations	Vi seljer bøker, blad o.l. på marknaden.	vi seljer bøker blad og liknande på marknaden	og liknande
+nn_name_01	names	Ivar Aasen reiste rundt i landet og samla ord.	ivar aasen reiste rundt i landet og samla ord	ivar aasen samla
+nn_name_03	names	Ho tok bussen frå Førde til Sogndal.	ho tok bussen frå førde til sogndal	førde sogndal
+nn_name_05	names	Torbjørg og Aslak budde på ein gard i Jølster.	torbjørg og aslak budde på ein gard i jølster	torbjørg aslak jølster
+nn_name_07	names	Toget mellom Voss og Myrdal går gjennom fjellet.	toget mellom voss og myrdal går gjennom fjellet	voss myrdal
+nn_punct_01	punctuation	«Kvar skal du?» spurde ho, og smilte.	kvar skal du spurde ho og smilte	kvar spurde
+nn_punct_03	punctuation	Dei hadde – trass i vêret – gått heile vegen.	dei hadde trass i vêret gått heile vegen	trass vêret heile vegen
+nn_punct_05	punctuation	Ho sa berre: «Nei.» Så gjekk ho.	ho sa berre nei så gjekk ho	berre gjekk
+nn_punct_07	punctuation	Kven sa “seks hundre ord”? Ingen av oss.	kven sa seks hundre ord ingen av oss	seks hundre ord
+nn_long_01	long	Når elevane har lese teksten, skal dei skrive eit kort samandrag og forklare med eigne ord kva forfattaren vil seie.	når elevane har lese teksten skal dei skrive eit kort samandrag og forklare med eigne ord kva forfattaren vil seie	elevane lese samandrag eigne
+nn_long_03	long	Om du ikkje har fått svar innan fristen, kan du ta kontakt med oss på telefon eller sende ein e-post.	om du ikkje har fått svar innan fristen kan du ta kontakt med oss på telefon eller sende ein e-post	ikkje innan ein
+nn_long_05	long	Sjølv om det regna heile dagen, heldt dei fram med arbeidet til langt på kveld, for dei visste at tida var knapp.	sjølv om det regna heile dagen heldt dei fram med arbeidet til langt på kveld for dei visste at tida var knapp	sjølv heldt visste tida

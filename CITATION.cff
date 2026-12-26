@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this test set, please cite it as below."
+title: "Nynorsk TTS test"
+version: "0.1"
+date-released: 2026-12-26
+authors:
+  - name: "Taleklar"
+license: CC-BY-4.0
+url: "https://taleklar.com/measuring-nynorsk-text-to-speech"
