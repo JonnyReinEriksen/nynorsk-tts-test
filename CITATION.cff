@@ -7,3 +7,4 @@ authors:
   - name: "Taleklar"
 license: CC-BY-4.0
 url: "https://taleklar.com/measuring-nynorsk-text-to-speech"
+repository-code: "https://github.com/JonnyReinEriksen/nynorsk-tts-test"
