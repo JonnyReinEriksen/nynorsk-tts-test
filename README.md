@@ -65,7 +65,10 @@ voice. The forced choice asks only which of two given sentences was said, and th
 It is a screen, not a judge:
 
 - The recognizer writes numbers as digits, so the numbers group also accepts the written digits,
-  and a wrongly formed number with the right value passes.
+  and a wrongly formed number with the right value passes. Some of its other spellings count as
+  the words read (`SAME` in `score.py`): *25 %* for *25 prosent*, *andreplass* for *andre plass*,
+  an abbreviation written back with its dots (*t.d.*, *ca.*), a hyphenated name heard as two words.
+  A voice that spells an abbreviation letter by letter (*T D*) still loses.
 - Its lean towards Bokmål shows in small margins. Calibrate it on a human Nynorsk reading of the
   same sentences: what it gets wrong on human speech is its own floor.
 - Norwegian's two word tones can't be seen in a transcript.

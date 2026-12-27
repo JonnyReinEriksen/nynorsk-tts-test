@@ -73,13 +73,26 @@ def load_sentences(name: str, path: Path | None = None) -> list[dict]:
     return rows
 
 
-def norm(text: str) -> list[str]:
-    """Lowercase words; punctuation and hyphens go (e-post = epost), decimal points too (14.30 = 1430)."""
+# how the recognizer writes some words that were read in full, abbreviations as it writes them
+# (a voice spelling "t.d." letter by letter is heard as "T D", which must not pass as "til dømes")
+SAME = {"andreplass": "andre plass", "tredjeplass": "tredje plass", "ca": "cirka", "jf": "jamfør",
+        "nr": "nummer", "kl": "klokka", "td": "til dømes", "ma": "mellom anna", "ol": "og liknande",
+        "osb": "og så bortetter", "dvs": "det vil seie"}
+
+
+def norm(text: str, same: dict[str, str] | None = None) -> list[str]:
+    """Lowercase words; punctuation and hyphens go (e-post = epost), decimal points too (14.30 = 1430).
+    % is prosent, a dash between numbers a hyphen (2–1 = 2-1), and SAME's spellings the words read."""
+    text = text.replace("%", " prosent").replace("‰", " promille")
+    text = re.sub(r"(?<=\d)\s*[–—]\s*(?=\d)", "-", text)
     text = text.lower().replace("−", "-")
+    # an abbreviation the recognizer writes with its dots (t.d., f.eks.) was heard as one: td, feks
+    text = re.sub(r"\b([^\W\d_]{1,3})\.([^\W\d_]{1,3})\.", r"\1\2", text)
     text = re.sub(r"(?<=\d)[.,:](?=\d)", "", text)
     text = re.sub(r"(?<=\w)-(?=\w)", "", text)
     text = re.sub(r"(?<=\d) (?=\d{3}\b)", "", text)  # 1 200 = 1200
-    return re.findall(r"[\wæøåéèêòóô]+", text)
+    same = SAME if same is None else same
+    return [w for t in re.findall(r"[\wæøåéèêòóô]+", text) for w in same.get(t, t).split()]
 
 
 def edits(a: list, b: list) -> int:
@@ -94,8 +107,13 @@ def edits(a: list, b: list) -> int:
 
 def score_row(row: dict, hyp: str) -> dict:
     h = norm(hyp)
-    refs = [norm(r) for r in row["spoken"].split(" || ")]
-    if row["category"] == "numbers":  # the recognizer writes numbers as digits
+    spoken = row["spoken"].split(" || ")
+    # a hyphenated name heard as two words (Is-slottet, "Is slottet") is the same reading
+    spoken += [r.replace("-", " ") for r in spoken if "-" in r]
+    refs = [norm(r) for r in spoken]
+    # the recognizer writes numbers as digits; the written text's abbreviations read as words
+    # (t.d. = til dømes), so a voice spelling them out still loses
+    if row["category"] in ("numbers", "abbreviations"):
         refs.append(norm(row["text"]))
     best = min(refs, key=lambda r: edits(r, h) / max(len(r), 1))
     wer = edits(best, h) / max(len(best), 1)
@@ -220,7 +238,8 @@ def report(results: list[dict], label: str) -> str:
 {chr(10).join(rows)}
 
 WER, CER, focus words and Bokmål written come from the free transcript, which leans to Bokmål by
-itself; numbers also accept the written digits. Nynorsk chosen is the forced choice: the share of
+itself; numbers and abbreviations also accept the written text (digits; an abbreviation the
+recognizer writes back, such as t.d., counts as the words read). Nynorsk chosen is the forced choice: the share of
 words with a Bokmål twin where the audio fits the Nynorsk word better. A screen to listen from, not
 a verdict (README.md).
 {forced_lost}
